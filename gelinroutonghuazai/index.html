@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>格林肉童话_卖火柴的小男孩_黑猫白袜子</title>
+<meta name="description" content="格林肉童话主题站，围绕卖火柴的小男孩与黑猫白袜子展开奇想故事、人物列传、故事年表与读者互动，收藏城市童话与暗色梦境。">
+<meta name="keywords" content="格林肉童话,卖火柴的小男孩,黑猫白袜子">
+<meta name="author" content="格林肉童话">
+<meta property="og:title" content="格林肉童话_卖火柴的小男孩_黑猫白袜子">
+<meta property="og:description" content="格林肉童话主题站，围绕卖火柴的小男孩与黑猫白袜子展开奇想故事、人物列传、故事年表与读者互动。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f2a45'/%3E%3Cpath d='M32 10l6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2z' fill='%23f2b34b'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "格林肉童话",
+  "url": "https://www.gelinmeitonghua.example/",
+  "inLanguage": "zh-CN",
+  "description": "以格林肉童话为底色的奇想故事站，聚焦卖火柴的小男孩与黑猫白袜子的城市童话叙事。",
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --ink:#1b2436;
+  --ink-soft:#3c4761;
+  --night:#1f2a45;
+  --night-2:#27344f;
+  --amber:#e9a13b;
+  --amber-deep:#c97f1d;
+  --berry:#9d3b55;
+  --mint:#8fc7b4;
+  --paper:#eef1f7;
+  --paper-2:#e2e7f0;
+  --line:rgba(31,42,69,.14);
+  --shadow:0 14px 38px rgba(27,36,54,.14);
+  --radius:18px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(1200px 600px at 85% -10%,rgba(233,161,59,.18),transparent 60%),
+    radial-gradient(900px 500px at -10% 20%,rgba(143,199,180,.20),transparent 55%),
+    var(--paper);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--amber-deep);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:800;letter-spacing:.01em}
+h1{font-size:clamp(1.9rem,4.4vw,3.1rem)}
+h2{font-size:clamp(1.45rem,2.7vw,2.1rem)}
+h3{font-size:clamp(1.1rem,1.9vw,1.35rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--amber);color:#1b2436;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(238,241,247,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:900;font-size:clamp(1.05rem,2vw,1.3rem);
+  color:var(--night);letter-spacing:.04em;
+  text-decoration:none;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:2rem;height:2rem;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#ffd88a,var(--amber) 55%,var(--amber-deep));
+  display:grid;place-items:center;color:#1b2436;font-size:.8rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(201,127,29,.35);
+  flex:0 0 auto;
+}
+.main-nav{margin-left:auto}
+.nav-list{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav-list a{
+  display:block;padding:.5rem .85rem;border-radius:999px;
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;
+  transition:background .25s,color .25s;
+}
+.nav-list a:hover,.nav-list a.is-active{
+  background:var(--night);color:#fff;text-decoration:none;
+}
+.menu-btn{
+  display:none;background:var(--night);color:#fff;border:0;border-radius:12px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+@media (max-width:820px){
+  .menu-btn{display:inline-block;margin-left:auto}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:var(--paper);border-bottom:1px solid var(--line);display:none;padding:.5rem 4% 1rem}
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column;align-items:stretch;gap:.15rem}
+  .nav-list a{padding:.75rem 1rem}
+}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#1b2436 0%,#27344f 55%,#3a2a3c 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;height:120%;
+  background:radial-gradient(circle,rgba(233,161,59,.22),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1rem,3vw,2.6rem);align-items:center;position:relative;z-index:1}
+.hero h1 span{color:#ffd88a}
+.hero .kicker{
+  display:inline-block;font-size:.82rem;letter-spacing:.22em;
+  text-transform:uppercase;color:#8fc7b4;margin-bottom:1rem;
+  border:1px solid rgba(143,199,180,.5);padding:.25rem .8rem;border-radius:999px;
+}
+.hero p{color:#d3d9e8;font-size:1.02rem;max-width:44em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;
+  padding:.7rem 1.4rem;border-radius:999px;transition:transform .2s,background .25s,box-shadow .25s;
+  text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(120deg,var(--amber),var(--amber-deep));color:#1b2436;box-shadow:0 10px 24px rgba(201,127,29,.32)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.32)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.hero-figure{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);
+  border-radius:24px;padding:.9rem;box-shadow:0 20px 50px rgba(0,0,0,.3);
+  transform:rotate(-1.2deg);
+}
+.hero-figure img{border-radius:16px;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.85rem;color:#b9c3d8;margin-top:.6rem;text-align:center}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{transform:none}
+}
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:60ch;margin-bottom:1.8rem}
+.section-head .tag{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.16em;
+  color:var(--berry);background:rgba(157,59,85,.10);
+  padding:.2rem .7rem;border-radius:6px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--ink-soft)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 6px 18px rgba(27,36,54,.06);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(233,161,59,.55)}
+.card h3{color:var(--night)}
+.card .meta{font-size:.82rem;color:#6a768f;margin-bottom:.6rem;letter-spacing:.03em}
+.card p{color:var(--ink-soft);font-size:.96rem}
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:640px){
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+}
+/* filter/search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;margin-bottom:1.4rem;
+}
+.toolbar input[type="search"]{
+  flex:1 1 220px;min-width:0;font:inherit;padding:.6rem .9rem;
+  border:1px solid var(--line);border-radius:12px;background:var(--paper);
+}
+.toolbar input[type="search"]:focus{background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--paper);color:var(--ink-soft);
+  border-radius:999px;padding:.4rem .95rem;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .22s;
+}
+.chip:hover{border-color:var(--amber);color:var(--amber-deep)}
+.chip.active{background:var(--night);color:#fff;border-color:var(--night)}
+.result-note{font-size:.88rem;color:#6a768f;margin:.2rem 0 1rem}
+.no-result{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+/* story list cards with actions */
+.story-card .actions{
+  display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto;padding-top:1rem;border-top:1px solid var(--line);
+}
+.act{
+  border:1px solid var(--line);background:var(--paper);color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .8rem;font:inherit;font-size:.84rem;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .22s;
+}
+.act:hover{border-color:var(--amber);color:var(--amber-deep);background:#fff}
+.act.liked{background:#ffe9e0;border-color:#e9a13b;color:#b5651d}
+.act.saved{background:#e7f4ef;border-color:var(--mint);color:#2f6b58}
+.story-card{position:relative}
+.badge{
+  position:absolute;top:-.7rem;left:1.2rem;background:linear-gradient(120deg,var(--amber),var(--amber-deep));
+  color:#1b2436;font-size:.75rem;font-weight:800;padding:.15rem .7rem;border-radius:999px;
+  box-shadow:0 4px 10px rgba(201,127,29,.3);
+}
+/* character panel */
+.char-layout{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:stretch}
+@media (max-width:820px){.char-layout{grid-template-columns:1fr}}
+.char-figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff}
+.char-figure img{aspect-ratio:16/11;object-fit:cover;transition:transform .5s}
+.char-figure:hover img{transform:scale(1.04)}
+.char-figure figcaption{padding:.8rem 1rem;font-size:.86rem;color:#6a768f}
+.char-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem}
+.char-list li{
+  background:#fff;border-left:4px solid var(--amber);border-radius:10px;
+  padding:.7rem 1rem;font-size:.94rem;color:var(--ink-soft);
+  box-shadow:0 4px 12px rgba(27,36,54,.05);
+}
+.char-list li strong{color:var(--night)}
+/* timeline */
+.timeline{position:relative;margin-top:1.4rem;padding-left:1.8rem}
+.timeline::before{content:"";position:absolute;left:.5rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(var(--amber),var(--berry))}
+.tl-item{position:relative;padding:0 0 1.5rem 0}
+.tl-item::before{
+  content:"";position:absolute;left:-1.52rem;top:.5rem;width:.75rem;height:.75rem;border-radius:50%;
+  background:var(--amber);box-shadow:0 0 0 4px rgba(233,161,59,.22);
+}
+.tl-item h3{font-size:1.05rem;margin-bottom:.25rem}
+.tl-item span{font-size:.82rem;font-weight:800;color:var(--berry);letter-spacing:.06em}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;color:var(--night);
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:rgba(233,161,59,.08)}
+.faq-q .plus{color:var(--amber-deep);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.95rem;color:var(--ink-soft)}
+/* comments */
+.comment-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+}
+.comment .who{font-weight:800;color:var(--night);font-size:.94rem}
+.comment time{font-size:.78rem;color:#7b869c;margin-left:.5rem}
+.comment p{margin:.4rem 0 0;font-size:.94rem;color:var(--ink-soft)}
+.comment-form{display:grid;gap:.6rem;margin-top:1.2rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem}
+.comment-form input,.comment-form textarea{
+  font:inherit;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;background:var(--paper);width:100%;
+}
+.comment-form textarea{min-height:5.5rem;resize:vertical}
+/* footer */
+.site-foot{background:var(--night);color:#c5cde0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+.site-foot h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-foot ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-foot a{color:#c5cde0}
+.site-foot a:hover{color:#ffd88a}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#93a0b8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--night);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(27,36,54,.35);opacity:0;pointer-events:none;transition:all .3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;display:none;place-items:center;z-index:95;
+  background:rgba(27,36,54,.55);padding:1.2rem;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .28s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal-box h3{margin-bottom:.5rem}
+.modal-box p{font-size:.94rem;color:var(--ink-soft)}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1rem}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--night);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(27,36,54,.35);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--amber);color:#1b2436}
+mark{background:rgba(233,161,59,.35);padding:0 .1em;border-radius:3px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true">★</span>格林肉童话</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#stories" class="is-active">故事集</a></li>
+        <li><a href="#characters">人物志</a></li>
+        <li><a href="#timeline">编年表</a></li>
+        <li><a href="#essays">夜读札记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">读者说</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">GELINMEITONGHUA · 城市奇想故事站</span>
+        <h1>格林肉童话：在<span>卖火柴的小男孩</span>身边，住着一只<span>黑猫白袜子</span></h1>
+        <p>这里收藏一批带有体温的暗色童话。清晨五点半的街道、结了霜的橱窗、一只走路时白袜子一明一灭的黑猫——我们把格林肉童话的粗颗粒质感重新缝进现代城市，让卖火柴的小男孩不再只是一个圣诞夜里的悲剧符号，而是一位会数火星、会记路牌、会跟黑猫讨价还价的少年讲述者。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">进入故事集</a>
+          <a class="btn btn-ghost" href="#characters">认识黑猫白袜子</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="冬夜街头的暖黄灯光，卖火柴的小男孩故事发生的城市背景" loading="eager" width="900" height="675">
+        <figcaption>一条被雪压低声响的街道，是每个格林肉童话的起点。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">故事集</span>
+        <h2>卖火柴的小男孩与黑猫白袜子的故事集</h2>
+        <p>以下十二则篇幅长短不一的篇章，构成了格林肉童话的骨架。你可以用搜索框找场景、找角色，也可以用标签筛选冷与暖、夜与晨。每篇都保留了完整的城市细节与可被相信的小小奇迹。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <input id="searchInput" type="search" placeholder="搜索篇名、角色或场景，例如：雪、袜子、火柴" aria-label="搜索故事">
+        <div class="chips" id="chips" role="group" aria-label="按标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="boy">小男孩</button>
+          <button class="chip" data-tag="cat">黑猫</button>
+          <button class="chip" data-tag="night">夜</button>
+          <button class="chip" data-tag="warm">暖</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 12 篇故事</p>
+
+      <div class="grid grid-3" id="storyGrid">
+
+        <article class="card story-card" data-tags="boy night" data-title="第一根火柴的温度">
+          <span class="badge">开篇</span>
+          <h3>第一根火柴的温度</h3>
+          <p class="meta">小男孩 · 夜 · 约 480 字</p>
+          <p>凌晨四点四十，街角面包房的排风口开始吐白气。小男孩蹲在铁栏杆后，用袖口护住最后三根火柴。他并不急着擦亮，先在心里默数一遍路灯——十七盏。擦亮第一根时，火苗短促得像一句没说完的话，却把他冻红的手指照成了蜜糖色。黑猫白袜子从纸箱后探出头，白袜子的边被火光舔了一下。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">♥ 喜欢 <span class="num">128</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card story-card" data-tags="cat night" data-title="白袜子上的雪粒">
+          <h3>白袜子上的雪粒</h3>
+          <p class="meta">黑猫 · 夜 · 约 420 字</p>
+          <p>黑猫白袜子走路有一种几乎听不见的节律：前爪落地、后爪跟进、白袜子一闪。它跟着小男孩走过三条巷子，把雪粒抖在每一级台阶的边角上，像替路过的人留下隐约的记号。没人知道它从哪来，只知道它从不进有暖气的屋，只在通风口的边缘坐下来，等小男孩擦亮第二根火柴。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">♥ 喜欢 <span class="num">96</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card story-card" data-tags="boy warm" data-title="面包房的排风口">
+          <h3>面包房的排风口</h3>
+          <p class="meta">小男孩 · 暖 · 约 500 字</p>
+          <p>面包房师傅每晚留一扇小窗，把边角的面包放到窗台上，说是给鸟，其实多半被小男孩拿走。他从不全拿，只取一个，再把手心的热度按在窗台上。谁都没有开口，这种默契构成了城市最不响亮的善意。黑猫白袜子蹲在他脚边，尾巴绕过他冻硬的小腿，像一根会呼吸的围巾。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">♥ 喜欢 <span class="num">147</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card story-card" data-tags="cat night" data-title="十七盏路灯的秘密">
+          <h3>十七盏路灯的秘密</h3>
+          <p class="meta">黑猫 · 夜 · 约 460 字</p>
+          <p>第十七盏路灯坏了一个冬天。小男孩每天路过都在报数，数到十七就停一下，像在点名。黑猫白袜子则在这盏灯下停留最久，仰头看那截不亮的灯管，尾巴一下一下敲着地面。后来有人说，灯没坏，只是它每年冬天都要休息一次。小男孩没说话，把自己的一根火柴靠在灯柱上，什么也没点燃。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">♥ 喜欢 <span class="num">83</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card story-card" data-tags="boy cat night" data-title="三次交换">
+          <h3>三次交换</h3>
+          <p class="meta">小男孩 · 黑猫 · 夜 · 约 520 字</p>
+          <p>小男孩和黑猫之间有三条不成文的约定：一根火柴换一次引路，一个面包换一次守夜，一句悄悄话换一次并肩而坐。三次交换从不过量，谁都不占便宜。格林肉童话的趣味就在这里——它不写拯救，只写交换，写两种孤独各让一步之后留下的余温。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">♥ 喜欢 <span class="num">204</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card story-card" data-tags="boy warm" data-title="雪地里的脚印">
+          <h3>雪地里的脚印</h3>
+          <p class="meta">小男孩 · 暖 · 约 470 字</p>
+          <p>雪停在凌晨五点二十七分，小男孩第一次看清自己的脚印：前深后浅，走得不稳，却精准地绕开了所有结冰的地方。他忽然意识到，黑猫白袜子总是走在他前面半步，先踩一踩，再回头看他。那半步的距离，是他整个冬天里唯一被预演过的路。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">♥ 喜欢 <span class="num">112</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card story-card" data-tags="boy night" data-title="旧报纸做的被子">
+          <h3>旧报纸做的被子</h3>
+          <p class="meta">小男孩 · 夜 · 约 440 字</p>
+          <p>他把捡来的旧报纸折成三层盖在膝盖上，新闻版朝里，天气版朝外。报纸上的字被体温慢慢烘热，像另一种炭。黑猫白袜子从报纸堆里挑出一张广告版，把报纸叼到通风口侧面包好，自己蜷进去，尾巴尖正好压住一个日期。那个日期后来成了格林肉童话里最常被引用的细节。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">♥ 喜欢 <span class="num">74</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card story-card" data-tags="cat warm" data-title="黑猫的温度">
+          <h3>黑猫的温度</h3>
+          <p class="meta">黑猫 · 暖 · 约 400 字</p>
+          <p>黑猫的体温比人高一点，贴在小腿外侧时几乎像一只小的火炉。白袜子上的绒毛在冷空气里会竖起，蹭到别人的袖口时留下细小的静电声。小男孩学会了用它来测量自己是否还冷：如果猫贴得近，说明风大了；如果猫睡得沉，说明天亮得快了。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">♥ 喜欢 <span class="num">131</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card story-card" data-tags="boy cat warm" data-title="奔跑的城市">
+          <h3>奔跑的城市</h3>
+          <p class="meta">小男孩 · 黑猫 · 暖 · 约 480 字</p>
+          <p>末班电车的灯扫过街道，小男孩跟着影子跑了两百米，黑猫白袜子在他右侧同步迈步。这一段被读者称为最不像童话的童话——没有魔法，只有两个赶不上末班车的身影，与一双被路灯照成琥珀色的脚印。副驾驶窗边有人看见他们，说那一瞬间，城市像被谁轻轻推了一下。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">♥ 喜欢 <span class="num">168</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card story-card" data-tags="boy night" data-title="火柴盒的第三层">
+          <h3>火柴盒的第三层</h3>
+          <p class="meta">小男孩 · 夜 · 约 510 字</p>
+          <p>火柴盒内衬有一层薄薄的纸，他把捡到的印章、糖纸、别人的铅笔屑都塞进第二层与第三层之间。那是他全部的行李。黑猫白袜子曾经用爪子扒开盒子，发现里面没有一根多余的火柴，只有一叠被压平的纸屑与一枚磨掉半边的纽扣。它嗅了嗅，把盒盖重新压好。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">♥ 喜欢 <span class="num">89</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card story-card" data-tags="cat night" data-title="雪后归途">
+          <h3>雪后归途</h3>
+          <p class="meta">黑猫 · 夜 · 约 430 字</p>
+          <p>雪停之后，风反而更冷。黑猫白袜子把耳朵压得很低，沿着墙根走，偶尔停下来嗅雪层下的砖缝。它知道哪一段路有两级台阶，哪一处井盖会在夜里发出空洞的回响。小男孩跟在它后面，把火柴盒揣在胸口，觉得归途不再是一条需要记住的路，而是一条有人先走过的路。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">♥ 喜欢 <span class="num">77</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card story-card" data-tags="boy cat warm" data-title="最后的火柴与白袜子">
+          <h3>最后的火柴与白袜子</h3>
+          <p class="meta">小男孩 · 黑猫 · 暖 · 约 540 字</p>
+          <p>清晨六点，天光刚刚够看清鞋面的裂纹。小男孩把最后一根火柴立在台阶上，没有擦。他弯腰对黑猫说，这根留着。白袜子在晨光里泛出台阶口的灰白，尾巴轻轻摆了两下。格林肉童话的故事很少给结局，这一次也只是给了一个供人继续讲述的停顿。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">♥ 喜欢 <span class="num">236</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="no-result" id="noResult">没有匹配的故事。试试把关键词缩短，或清空搜索与标签筛选。</div>
+    </div>
+  </section>
+
+  <section id="characters">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">人物志</span>
+        <h2>两个角色的完整设定</h2>
+        <p>格林肉童话的叙事重心不在情节的反转，而在两个角色的质地。以下是对卖火柴的小男孩与黑猫白袜子的完整设定，包括习性、口头禅、随身物与相互关系，可直接作为同人创作与朗读会文本的底稿。</p>
+      </div>
+      <div class="char-layout">
+        <figure class="char-figure">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="雾气中的城市街道，卖火柴的小男孩故事里的清晨场景" loading="lazy" width="900" height="618">
+          <figcaption>清晨的街道薄雾，是他每天出发时间点的注脚。</figcaption>
+        </figure>
+        <div>
+          <h3>卖火柴的小男孩</h3>
+          <p>十四岁上下，身高停在去年冬天的那条刻度线上。他说话慢，喜欢把话拆成两半，后半句常常留给黑猫。他不承认自己冷，只承认“风有点吵”。他的全部家当是一只旧火柴盒、一件袖口起球的外套，以及一本从垃圾桶里捡来的、缺了封面的大字典。</p>
+          <ul class="char-list">
+            <li><strong>随身物：</strong>旧火柴盒，内衬夹层装着纸屑、糖纸与一枚磨掉半边的纽扣。</li>
+            <li><strong>习惯：</strong>每晚报数路灯，从第一盏数到第十七盏；面包只取一个。</li>
+            <li><strong>口头禅：</strong>“这根留着。”——火柴、面包、话，都可以留着。</li>
+            <li><strong>与黑猫的关系：</strong>三次交换，从不越界，各让一步。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="char-layout" style="margin-top:2rem">
+        <div>
+          <h3>黑猫白袜子</h3>
+          <p>一只四爪雪白、通体墨黑的短毛猫，来历不明，年龄不详。它走路安静，落地时尾巴先稳，白袜子是它身上唯一会被灯光迅速捕捉的部分。它不爱被人抱，但允许小男孩把手按在它的肩胛上。它能记住三段以上的路线，知道每一处通风口与井盖的位置。</p>
+          <ul class="char-list">
+            <li><strong>行动方式：</strong>总走在前方半步，先踩一踩再回头。</li>
+            <li><strong>特征：</strong>白袜子边角常挂着雪粒，走路时一明一灭。</li>
+            <li><strong>怪癖：</strong>从不在有暖气的室内久留，偏爱通风口边缘。</li>
+            <li><strong>与小男孩的关系：</strong>引路者、守夜者、并肩者，三重身份轮换。</li>
+          </ul>
+        </div>
+        <figure class="char-figure">
+          <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=900&q=70" alt="一只黑猫在夜色中，白袜子落地无声，对应格林肉童话里的黑猫白袜子" loading="lazy" width="900" height="618">
+          <figcaption>黑猫白袜子：白袜子是它唯一会被灯捕捉的部分。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">编年表</span>
+        <h2>格林肉童话故事线索年表</h2>
+        <p>把十二则故事按城市冬夜的时序排开，可以看到一条由冷到暖、由独行到并肩的曲线。以下年表以故事内部的虚构日期为准。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span>十一月末 · 初雪</span>
+          <h3>第十七盏路灯熄灭的那夜</h3>
+          <p>小男孩第一次在黑猫白袜子面前报数，数到十七时停了一下，随后把一根火柴靠在灯柱上。城市开始变冷，故事开始有了刻度。</p>
+        </div>
+        <div class="tl-item">
+          <span>十二月上旬 · 排风口</span>
+          <h3>面包房留灯的日子</h3>
+          <p>面包师傅每晚把边角面包放上窗台，小男孩只取一个。黑猫白袜子学会了在窗台下方等候，尾巴绕在小男孩冻硬的小腿上。</p>
+        </div>
+        <div class="tl-item">
+          <span>十二月中旬 · 大雪</span>
+          <h3>三次交换的约定成立</h3>
+          <p>一根火柴换引路，一个面包换守夜，一句悄悄话换并肩。约定没有文字，只由两个身影在巷口的并排停留确认。</p>
+        </div>
+        <div class="tl-item">
+          <span>十二月下旬 · 末班电车</span>
+          <h3>奔跑的两百米</h3>
+          <p>灯扫过街道，两个身影同步迈步。副驾驶窗边有人看见他们，那段琥珀色的脚印成了城市冬夜最常被提起的画面。</p>
+        </div>
+        <div class="tl-item">
+          <span>十二月末 · 天光</span>
+          <h3>最后一根火柴留在台阶上</h3>
+          <p>小男孩没有擦亮最后一根火柴。他被允许把某样东西留下来，而黑猫白袜子只是摆了两下尾巴。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="essays">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">夜读札记</span>
+        <h2>关于格林肉童话的写作札记与场景笔记</h2>
+        <p>这一栏收录的是创作过程中的观察与拆解，讲清了为什么卖火柴的小男孩在黑猫白袜子的陪伴下，仍能保留那种克制的温度。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>为什么把火柴写成“可被留下”的东西</h3>
+          <p>在传统的圣诞夜叙事里，火柴是耗尽性的资源，一根接一根，直到人消失。格林肉童话的写法反过来：火柴可以被留着。这种“可保留性”让小男孩从被消耗的角色，变成了有选择权的人。他会说“这根留着”，就说明他在计算、在计划、在想着之后的事。黑猫白袜子站在他身边的意义，就是让这个“之后”有了被相信的理由。</p>
+        </article>
+        <article class="card">
+          <h3>白袜子的视觉功能</h3>
+          <p>全黑的猫在城市夜色里几乎没有轮廓，唯一能被识别的就是四只白袜子。它像一组行走的标点，把小男孩的路线断成短句。读者跟着白袜子走，自然就把注意力放到了“怎么走”而不是“走到哪”。这也是格林肉童话常用的手法：用一个小面积的高对比细节，替代大段的描写。</p>
+        </article>
+        <article class="card">
+          <h3>城市里真正冷的不是天气</h3>
+          <p>故事里的雪从来不大，风也不算猛，冷的多半来自“没有人等你”。黑猫白袜子一次也没有把小男孩领进有暖气的屋子，它只负责在他前面半步，踩一踩，回头看他。那半步的距离，比任何一次取暖都更能抵抗冬天。这个细节反复出现在故事集与人物志里，是格林肉童话反复回响的动机。</p>
+        </article>
+        <article class="card">
+          <h3>朗读会与文本节奏</h3>
+          <p>十二则故事里有九则适合三分钟内朗读完，节奏靠短句与停顿支撑。每则末尾不写结局，只留一个动作：压好盒盖、摆两下尾巴、把火柴立起来。这种停顿让听众在安静里完成自己的续写，也让格林肉童话的文本适合在小型朗读会与电台夜读中呈现。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2>你可能想了解的几个问题</h2>
+        <p>关于格林肉童话的定位、故事的使用方式、角色设定与更新节奏，这里集中回答。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">格林肉童话是什么？和卖火柴的小男孩有什么关系？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>格林肉童话是本站在用的城市奇想写作主张：保留童话的粗颗粒质感，但让故事落在真实的街道、温度与气味里。卖火柴的小男孩是这套约定下最重要的讲述者，他不再是单纯的悲剧符号，而是一个会数路灯、会留住火柴的具体少年。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">黑猫白袜子有名字的由来吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>没有正式名字。小男孩只按它四爪雪白的特征叫它“黑猫白袜子”。这个称呼不是命名，只是识别，正好符合他们之间三条约定式的相处方式：各让一步，不过分亲近，也不拖累对方。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">故事集里的情节是否基于真实事件？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>故事集属于城市童话创作，场景设定取材于冬夜街道的常见细节，例如面包房的排风口、末班电车、结冰的台阶与坏掉的路灯。人物与事件为虚构，但感官细节均可与日常经验对应。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以转载或用于朗读活动吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>非商业的朗读、读书会与课堂分享，欢迎在使用时标注来源为格林肉童话。如需整篇转载或改编，请通过页脚的投稿入口与我们联系，我们会提供带完整人物设定与朗读节奏建议的文本包。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">故事集多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>冬季以每周一则的节奏更新，其余季节保留每月两则。更新前会先在读者说栏目里放出一句开篇，供大家投票与猜测接下来的方向。当前故事集共收录十二则，年表也已同步更新。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">读者说</span>
+        <h2>读者留言与互动</h2>
+        <p>这里保留读者对格林肉童话、卖火柴的小男孩与黑猫白袜子的真实回应。你可以留下自己的看法，也欢迎把喜欢的篇目分享给朋友。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div>
+          <ul class="comment-list" id="commentList">
+            <li class="comment">
+              <span class="who">阿岑</span><time datetime="2026-11-28">2026-11-28</time>
+              <p>读完《十七盏路灯的秘密》后，我在自己家楼下数了一遍路灯，正好十七盏。格林肉童话把日常动作变成了有重量的细节。</p>
+            </li>
+            <li class="comment">
+              <span class="who">小满</span><time datetime="2026-12-01">2026-12-01</time>
+              <p>黑猫白袜子走在前方半步那段写得非常好。卖火柴的小男孩第一次被预演过一次路，这句话我抄下来了。</p>
+            </li>
+            <li class="comment">
+              <span class="who">老周</span><time datetime="2026-12-02">2026-12-02</time>
+              <p>建议把《火柴盒的第三层》做成朗读版，短句很有节奏，读出来比看更有味道。</p>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <form class="comment-form" id="commentForm">
+            <label for="cname" style="font-weight:700;color:var(--night)">昵称</label>
+            <input id="cname" name="cname" type="text" placeholder="怎么称呼你" required>
+            <label for="ctext" style="font-weight:700;color:var(--night)">留言</label>
+            <textarea id="ctext" name="ctext" placeholder="说点什么关于卖火柴的小男孩或黑猫白袜子……" required></textarea>
+            <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+              <button type="submit" class="btn btn-primary">发表留言</button>
+              <button type="button" class="btn btn-ghost" id="copyLink" style="background:var(--paper);color:var(--night);border:1px solid var(--line)">复制本页链接</button>
+              <button type="button" class="btn btn-ghost" id="submitEntry" style="background:var(--paper);color:var(--night);border:1px solid var(--line)">投稿入口</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>格林肉童话</h4>
+        <p style="font-size:.9rem;color:#a9b4c9">以格林肉童话为底色的城市奇想故事站，持续讲述卖火柴的小男孩与黑猫白袜子在冬夜街道上的细小交换与并肩。所有篇章均为原创设定。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#stories">故事集</a></li>
+          <li><a href="#characters">人物志</a></li>
+          <li><a href="#timeline">编年表</a></li>
+          <li><a href="#essays">夜读札记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词索引</h4>
+        <ul>
+          <li>格林肉童话</li>
+          <li>卖火柴的小男孩</li>
+          <li>黑猫白袜子</li>
+          <li>城市奇想故事</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 格林肉童话 · 内容为原创虚构设定</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="entryModal" role="dialog" aria-modal="true" aria-labelledby="entryTitle">
+  <div class="modal-box">
+    <h3 id="entryTitle">投稿入口</h3>
+    <p>欢迎为格林肉童话投稿。请把你的故事片段、人物设定或朗读脚本通过邮件发送至 submit@gelinmeitonghua.example，并注明是否愿意署笔名。采纳后我们会回复编辑意见，并同步进故事集与编年表。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="entryClose">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=820){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* active nav highlight */
+  var navLinks=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120,current=navLinks[0];
+    sections.forEach(function(sec,i){
+      if(sec && sec.offsetTop<=pos){current=navLinks[i];}
+    });
+    navLinks.forEach(function(a){a.classList.toggle('is-active',a===current);});
+    toTop.classList.toggle('show',window.scrollY>600);
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* filter + search */
+  var grid=document.getElementById('storyGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.story-card'));
+  var input=document.getElementById('searchInput');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var resultNote=document.getElementById('resultNote');
+  var noResult=document.getElementById('noResult');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=input.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var title=(card.getAttribute('data-title')||'')+' '+card.textContent;
+      var tagOk=(activeTag==='all')||tags.indexOf(activeTag)>-1;
+      var qOk=(!q)||title.toLowerCase().indexOf(q)>-1;
+      var show=tagOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    resultNote.textContent='共 '+visible+' 篇故事';
+    noResult.style.display=visible===0?'block':'none';
+  }
+  input.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* like & save */
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var num=btn.querySelector('.num');
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      var n=parseInt(num.textContent,10);
+      num.textContent=liked?n+1:n-1;
+      if(liked) showToast('已喜欢这篇格林肉童话');
+    }else if(btn.classList.contains('save')){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.firstChild.nodeValue=saved?'★ 已收藏 ':'☆ 收藏 ';
+      showToast(saved?'已加入收藏':'已取消收藏');
+    }
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* comment form */
+  var commentForm=document.getElementById('commentForm');
+  var commentList=document.getElementById('commentList');
+  commentForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('cname').value.trim();
+    var text=document.getElementById('ctext').value.trim();
+    if(!name||!text) return;
+    var li=document.createElement('li');
+    li.className='comment';
+    var today=new Date();
+    var d=today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0');
+    li.innerHTML='<span class="who"></span><time datetime="'+d+'">'+d+'</time><p></p>';
+    li.querySelector('.who').textContent=name;
+    li.querySelector('p').textContent=text;
+    commentList.insertBefore(li,commentList.firstChild);
+    commentForm.reset();
+    showToast('留言已发布，感谢分享');
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      },function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('页面链接已复制');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* entry modal */
+  var modal=document.getElementById('entryModal');
+  document.getElementById('submitEntry').addEventListener('click',function(){modal.classList.add('open');});
+  document.getElementById('entryClose').addEventListener('click',function(){modal.classList.remove('open');});
+  modal.addEventListener('click',function(e){if(e.target===modal) modal.classList.remove('open');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape') modal.classList.remove('open');});
+
+  /* to top */
+  var toTop=document.getElementById('toTop');
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>

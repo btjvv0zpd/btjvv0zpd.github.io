@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成了全班的公共玩具_班级共享玩具计划_校园玩具借阅管理</title>
+<meta name="description" content="成了全班的公共玩具：介绍班级共享玩具计划、校园玩具借阅规则、轮值管理员与玩具维护保养方法，让每一个孩子都能公平轮流玩到心仪的玩具。">
+<meta name="keywords" content="成了全班的公共玩具,班级共享玩具,校园玩具借阅,玩具轮流玩,班级玩具管理">
+<link rel="canonical" href="https://example.com/gonggongwanju">
+<style>
+:root{
+  --brand:#2f6f7a;
+  --brand-dark:#1f4e56;
+  --brand-light:#e6f1f2;
+  --accent:#e2793b;
+  --accent-soft:#fbe9dc;
+  --ink:#22303a;
+  --ink-soft:#4c5c67;
+  --line:#d7e0e2;
+  --bg:#f6f9f9;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,78,86,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em;}
+h2{font-size:clamp(1.4rem,2.4vw,2rem);}
+h3{font-size:clamp(1.1rem,1.6vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.section{padding:clamp(48px,7vw,88px) 0;}
+.section-head{max-width:760px;margin-bottom:34px;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--brand);background:var(--brand-light);
+  padding:.25em .9em;border-radius:999px;margin-bottom:14px;
+}
+.lead{color:var(--ink-soft);}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,249,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:18px;justify-content:space-between;padding:12px 0;}
+.logo{
+  font-weight:800;font-size:clamp(1rem,1.5vw,1.15rem);
+  color:var(--brand-dark);text-decoration:none;display:flex;align-items:center;gap:8px;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block;}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;padding:7px 12px;font-size:.9rem;color:var(--brand-dark);cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:6px;margin:0;padding:0;}
+.nav a{
+  text-decoration:none;color:var(--ink-soft);font-size:.93rem;
+  padding:8px 11px;border-radius:10px;display:block;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+.nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#eaf3f4 0%,#f7fbfb 55%,#fdf1e7 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,52px);align-items:center;padding:clamp(44px,6vw,76px) 0;}
+.hero h1{font-size:clamp(1.9rem,4vw,3rem);color:var(--brand-dark);}
+.hero .lead{font-size:clamp(1rem,1.2vw,1.1rem);}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;}
+.btn{
+  display:inline-block;text-decoration:none;font-weight:600;font-size:.95rem;
+  padding:.75em 1.6em;border-radius:999px;border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,111,122,.28);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{background:var(--white);border-color:var(--line);color:var(--brand-dark);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);background:var(--brand-light);}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-soft);padding:10px 14px;background:var(--white);}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px;}
+.stat{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;}
+.stat b{display:block;font-size:clamp(1.3rem,2.2vw,1.75rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-soft);}
+
+/* Cards / grid */
+.grid{display:grid;gap:20px;}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr));}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr));}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd2d6;}
+.card h3{color:var(--brand-dark);}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:0;}
+.card .tag{
+  display:inline-block;font-size:.75rem;letter-spacing:.06em;color:var(--accent);
+  background:var(--accent-soft);padding:.15em .7em;border-radius:999px;margin-bottom:10px;
+}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:24px;}
+.chip{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;
+  padding:.45em 1.1em;font-size:.87rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
+.search-box input{
+  font:inherit;font-size:.9rem;padding:.55em 1em;border-radius:999px;border:1px solid var(--line);
+  background:var(--white);color:var(--ink);min-width:200px;
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:2px;}
+.empty-hint{color:var(--ink-soft);font-size:.9rem;padding:16px 0;display:none;}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr));}
+.step{
+  position:relative;background:var(--white);border:1px solid var(--line);
+  border-radius:var(--radius);padding:20px 22px 20px 62px;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:18px;top:20px;width:30px;height:30px;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;
+  font-weight:700;font-size:.9rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.35em;}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* Article list */
+.article-list{display:grid;gap:18px;}
+.article{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 22px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:start;
+}
+.article h3{font-size:1.05rem;margin-bottom:.3em;}
+.article .meta{font-size:.8rem;color:var(--ink-soft);margin-bottom:.5em;}
+.article p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .7em;}
+.article-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;}
+.mini-btn{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;
+  font-size:.82rem;padding:.35em .95em;cursor:pointer;color:var(--ink-soft);transition:.2s;
+  font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b5531c;}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+
+/* FAQ */
+.faq{display:grid;gap:12px;}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;
+  color:var(--brand-dark);padding:16px 20px;cursor:pointer;display:flex;justify-content:space-between;gap:14px;
+}
+.faq-item button:focus-visible{outline:2px solid var(--brand);outline-offset:-3px;}
+.faq-item .icon{color:var(--accent);transition:transform .25s;}
+.faq-item[open] .icon{transform:rotate(45deg);}
+.faq-body{padding:0 20px 18px;color:var(--ink-soft);font-size:.93rem;}
+.faq-body p{margin:0;}
+
+/* Banner / CTA */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:24px;padding:clamp(28px,4vw,48px);
+  display:grid;grid-template-columns:1.4fr 1fr;gap:26px;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4em;}
+.cta-band p{color:#d9eaec;margin:0;}
+.cta-band .btn-ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff;}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.14);}
+
+/* Footer */
+.site-footer{background:#1b2f35;color:#c4d5d8;padding:clamp(36px,5vw,56px) 0 26px;margin-top:20px;}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:26px;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7em;}
+.site-footer a{color:#c4d5d8;text-decoration:none;font-size:.9rem;display:inline-block;padding:3px 0;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:26px;padding-top:16px;font-size:.82rem;color:#93aaae;}
+
+/* Toast & top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7em 1.3em;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--white);color:var(--brand-dark);
+  cursor:pointer;font-size:1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-light);}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{display:none;width:100%;}
+  .nav.open{display:block;}
+  .header-inner{flex-wrap:wrap;}
+  .nav ul{flex-direction:column;gap:2px;padding:8px 0;}
+  .nav a{padding:10px 12px;}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr;}
+  .article{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>成了全班的公共玩具</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">计划概述</a></li>
+        <li><a href="#rules">借阅规则</a></li>
+        <li><a href="#toys">玩具目录</a></li>
+        <li><a href="#stories">班级故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="intro">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>一件玩具，成了全班的公共玩具</h1>
+        <p class="lead">当孩子们最心爱的玩具被放进班级共享柜，它就不再只属于某一个人，而是成了全班的公共玩具。我们用一套简单透明的借阅制度、轮值管理员和保养档案，让每个孩子都能公平、安心地轮流玩到喜欢的玩具，也让分享这件事变得具体而温暖。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#toys">查看玩具目录</a>
+          <a class="btn btn-ghost" href="#rules">了解借阅规则</a>
+        </div>
+        <div class="stats" aria-label="计划数据">
+          <div class="stat"><b>36</b><span>班级共享玩具在册数量</span></div>
+          <div class="stat"><b>420+</b><span>每学期轮借人次</span></div>
+          <div class="stat"><b>100%</b><span>玩具完好归架率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?auto=format&fit=crop&w=900&q=70" alt="孩子们在教室里一起整理班级共享玩具柜，桌面摆放积木和拼图" width="900" height="600" loading="eager">
+        <figcaption>班级共享玩具柜：课前登记、课后归位，成了全班的公共玩具由大家一起守护。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="rules">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">借阅规则</span>
+        <h2>让“公共玩具”玩得公平，也玩得长久</h2>
+        <p class="lead">成了全班的公共玩具之后，最怕的不是磨损，而是没人管理、没人负责。我们把借还流程压缩成四个动作，孩子五分钟就能学会，家长也看得明白。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>登记借用</h3>
+          <p>借用前在班级借阅本写下自己的名字与归还日期。每一件成了全班的公共玩具都有编号，登记清楚就不容易“失踪”。</p>
+        </article>
+        <article class="step">
+          <h3>限时体验</h3>
+          <p>单次借用不超过两天，热门玩具一次只借一人。到期未还，轮值管理员会轻声提醒，把顺序交还给下一位同学。</p>
+        </article>
+        <article class="step">
+          <h3>爱护归还</h3>
+          <p>归还前清点配件、擦净表面。若有磕碰或缺少零件，在登记本上如实说明，方便后续修补记录。</p>
+        </article>
+        <article class="step">
+          <h3>轮值检查</h3>
+          <p>每周由两名轮值管理员清点共享柜，核对数量与状态，并为本周使用最多的玩具做一次简单清洁。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="toys" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">玩具目录</span>
+        <h2>班级共享玩具清单与筛选</h2>
+        <p class="lead">目录按类型标注，方便孩子按兴趣选择。点击标签可筛选，也可以用搜索框查找具体玩具名称。这里的每一件都曾是某个孩子的心头好，如今成了全班的公共玩具。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="拼搭" aria-pressed="false">拼搭类</button>
+        <button class="chip" data-filter="益智" aria-pressed="false">益智类</button>
+        <button class="chip" data-filter="运动" aria-pressed="false">运动类</button>
+        <button class="chip" data-filter="角色" aria-pressed="false">角色扮演</button>
+        <div class="search-box">
+          <label for="toySearch" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">搜索玩具</label>
+          <input id="toySearch" type="search" placeholder="搜索：积木、棋盘、跳绳…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="toyGrid">
+        <article class="card" data-cat="拼搭" data-name="大型积木套装">
+          <span class="tag">拼搭类</span>
+          <h3>大型积木套装</h3>
+          <p>共 320 块基础积木，适合多人合作搭建。作为成了全班的公共玩具，它每周都会迎来一组新的搭建小组，图纸本上留着上一组留下的作品草图。</p>
+        </article>
+        <article class="card" data-cat="益智" data-name="六面立体拼图">
+          <span class="tag">益智类</span>
+          <h3>六面立体拼图</h3>
+          <p>六面可旋转的立体拼图，考验空间想象。限时借用两天，孩子们常常在午休时围着它讨论下一步转法。</p>
+        </article>
+        <article class="card" data-cat="运动" data-name="计数跳绳">
+          <span class="tag">运动类</span>
+          <h3>计数跳绳</h3>
+          <p>带计数功能的跳绳，三根一组。课间借用、上课前归还，是共享柜里周转最快的一类活动玩具。</p>
+        </article>
+        <article class="card" data-cat="角色" data-name="小小实验室套装">
+          <span class="tag">角色扮演</span>
+          <h3>小小实验室套装</h3>
+          <p>含护目镜、量杯和演示卡片。孩子们轮流扮演实验员，把观察结果写在共享记录本上。</p>
+        </article>
+        <article class="card" data-cat="益智" data-name="双人策略棋盘">
+          <span class="tag">益智类</span>
+          <h3>双人策略棋盘</h3>
+          <p>一套完整棋具加计分卡。因为喜欢的人多，我们规定按周排轮次，确保每个人都有机会。</p>
+        </article>
+        <article class="card" data-cat="拼搭" data-name="磁力片轨道">
+          <span class="tag">拼搭类</span>
+          <h3>磁力片轨道</h3>
+          <p>可拼接的轨道与小球，适合搭建长距离滑道。配件较多，归还需要按格位复位，培养孩子的秩序感。</p>
+        </article>
+        <article class="card" data-cat="角色" data-name="木质点心铺">
+          <span class="tag">角色扮演</span>
+          <h3>木质点心铺</h3>
+          <p>木制点心和收银台组合，常用于班会的情景剧排练。成了全班的公共玩具后，道具价格牌被孩子们重新设计过一版。</p>
+        </article>
+        <article class="card" data-cat="运动" data-name="软式躲避球">
+          <span class="tag">运动类</span>
+          <h3>软式躲避球</h3>
+          <p>轻软材质、低弹跳，适合室内活动区使用。借用需两人共同登记，避免一个人说了算。</p>
+        </article>
+        <article class="card" data-cat="益智" data-name="观察放大镜组">
+          <span class="tag">益智类</span>
+          <h3>观察放大镜组</h3>
+          <p>三只不同倍率的放大镜，常被带去观察植物叶片。归还时要擦净镜片，这是共享柜的小约定。</p>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的玩具，换个关键词或筛选标签试试。</p>
+    </div>
+  </section>
+
+  <section class="section" id="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">班级故事</span>
+        <h2>那些在共享柜前发生的小事</h2>
+        <p class="lead">玩具一旦成了全班的公共玩具，它的故事就不再只关于玩耍，还关于等待、轮流、修补与约定。下面记录了几则班级里的真实片段。</p>
+      </div>
+      <div class="article-list">
+
+        <article class="article">
+          <div>
+            <h3>第一次为一件玩具排班</h3>
+            <p class="meta">三年级二班 · 借阅记录 · 2026年11月</p>
+            <p>那套双人策略棋盘刚到共享柜时，一周内几乎每天都有人登记。我们索性在墙边贴了一张轮次表，把名字按顺序排开。轮到谁，谁就在午休时把棋盘摆好。孩子慢慢明白：喜欢可以申请，但不能插队，公用物品的快乐来自秩序。</p>
+            <div class="article-actions">
+              <button class="mini-btn like" data-count="18">👍 有用 <span>18</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+          <figure style="margin:0;max-width:200px;">
+            <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=500&q=70" alt="两名小学生在课桌上对弈共享柜里的双人策略棋盘" width="500" height="375" loading="lazy" style="border-radius:12px;">
+          </figure>
+        </article>
+
+        <article class="article">
+          <div>
+            <h3>一块积木的修补记录</h3>
+            <p class="meta">共享柜维护小组 · 2026年10月</p>
+            <p>大型积木套装里的两块零件出现裂口，本打算更换，孩子们提议先用修补胶固定并在记录本上标注。这次的修补经历被写进了共享柜的维护档案，也让后来借用的同学更加小心。成了全班的公共玩具并不是“别人不会心疼”，而是一起想办法让它多陪大家一段时间。</p>
+            <div class="article-actions">
+              <button class="mini-btn like" data-count="12">👍 有用 <span>12</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+          <figure style="margin:0;max-width:200px;">
+            <img src="https://images.unsplash.com/photo-1558060370-d644479cb6f7?auto=format&fit=crop&w=500&q=70" alt="老师和孩子一起检查共享柜里的积木并做修补标记" width="500" height="375" loading="lazy" style="border-radius:12px;">
+          </figure>
+        </article>
+
+        <article class="article">
+          <div>
+            <h3>轮值管理员的一天</h3>
+            <p class="meta">轮值日志 · 2026年9月</p>
+            <p>每周五下午，两名轮值管理员会打开共享柜，逐一核对编号，把借阅本上未归的条目圈出来，再为使用频繁的玩具擦拭表面。这套流程不复杂，却让孩子第一次意识到：公共物品的整洁不是自动发生的，而是有人在维护。</p>
+            <div class="article-actions">
+              <button class="mini-btn like" data-count="9">👍 有用 <span>9</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+          <figure style="margin:0;max-width:200px;">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=500&q=70" alt="轮值管理员在班级共享柜前清点玩具并填写借阅登记本" width="500" height="375" loading="lazy" style="border-radius:12px;">
+          </figure>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">经验解读</span>
+        <h2>共享玩具如何长期运转</h2>
+        <p class="lead">让一件玩具长期保持可用，比让它热闹一阵更难。下面从流程、人员与维护三方面梳理班级共享玩具的实践要点。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">流程</span>
+          <h3>把规则写短，写在看得见的地方</h3>
+          <p>规则贴在共享柜上方，三条即可：登记借、按时还、有损坏要说明。规则越短越容易被记住，孩子不需要在课间纠结流程，也就不会因为“来不及”而随手放回。<strong>成了全班的公共玩具</strong>之后，透明比严格更重要。</p>
+        </article>
+        <article class="card">
+          <span class="tag">人员</span>
+          <h3>轮值角色让孩子产生责任感</h3>
+          <p>轮值管理员每周更换，人人有份。清点、擦拭、核对登记本是具体可完成的动作，孩子在完成任务后更容易对公共财产形成归属感。这种归属感，比任何一次口头提醒都有效。</p>
+        </article>
+        <article class="card">
+          <span class="tag">维护</span>
+          <h3>为玩具建立简单的维护档案</h3>
+          <p>每件玩具一张卡片，记录启用时间、配件清单与修补记录。卡片不必复杂，关键是连续。当维护档案积累了一学期，家长与老师都能看出哪些玩具耐用、哪些需要更换。</p>
+        </article>
+        <article class="card">
+          <span class="tag">边界</span>
+          <h3>明确哪些东西不适合进共享柜</h3>
+          <p>易碎、含小零件、需要电源、或个人卫生用品，一般不建议放入。挑选时优先考虑耐摔、易清洁、多人可参与的玩具，这能显著减少后续纠纷。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于班级共享玩具的十个细节</h2>
+        <p class="lead">家长和老师在建立共享柜之前，往往会关心同一批问题。下面整理了最常被问到的几条，供参考。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary style="list-style:none;cursor:pointer;"><button type="button" aria-expanded="true">玩具损坏了怎么办？<span class="icon">＋</span></button></summary>
+          <div class="faq-body"><p>先在登记本上如实记录损坏位置，再由轮值管理员判断可修补或需更换。轻微裂口可用修补胶处理并标注，影响使用的玩具会暂时下架，避免其他同学继续借用。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary style="list-style:none;cursor:pointer;"><button type="button">孩子不愿意分享自己的玩具可以吗？<span class="icon">＋</span></button></summary>
+          <div class="faq-body"><p>完全可以。共享玩具的参与始终以自愿为前提。愿意放进来，说明孩子已经理解公共使用的方式；不愿意，也应尊重他的选择。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary style="list-style:none;cursor:pointer;"><button type="button">借阅时间为什么定在两天？<span class="icon">＋</span></button></summary>
+          <div class="faq-body"><p>两天足以完成一次比较完整的玩耍体验，又不至于让热门玩具长期闲置在个人手中。周末可以顺延，由管理员在登记本上注明。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary style="list-style:none;cursor:pointer;"><button type="button">共享柜需要多大空间？<span class="icon">＋</span></button></summary>
+          <div class="faq-body"><p>通常一个双门矮柜即可容纳三十余件中小型玩具。柜内按编号分区，柜面贴分类标签，取放都方便孩子独立完成。</p></div>
+        </details>
+        <details class="faq-item">
+          <summary style="list-style:none;cursor:pointer;"><button type="button">家长如何参与？<span class="icon">＋</span></button></summary>
+          <div class="faq-body"><p>可以参与玩具捐赠、协助清洁，或在每月的维护日帮忙检查配件。家长不需要长期驻守，关键是在孩子提到轮值时给予正向回应。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>让你的旧玩具成为全班的公共玩具</h2>
+          <p>如果你家里有闲置但仍完好的玩具，欢迎带来共享柜。我们会登记编号、清洁分类，并在一周内上架。每一件新加入的玩具，都会让班级的轮借名单多出一段期待。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start;">
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+          <a class="btn btn-primary" href="#top" style="background:#fff;color:var(--brand-dark);">回到页面顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>成了全班的公共玩具</h3>
+        <p style="font-size:.9rem;color:#8fa8ac;">班级共享玩具计划，致力于用简单的规则与持续的维护，让每个孩子都能公平地轮流玩到喜欢的玩具，并从等待与分享中获得成长。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <a href="#intro">计划概述</a><br>
+        <a href="#rules">借阅规则</a><br>
+        <a href="#toys">玩具目录</a><br>
+        <a href="#stories">班级故事</a><br>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <a href="#toys">班级共享玩具清单</a><br>
+        <a href="#rules">校园玩具借阅流程</a><br>
+        <a href="#guide">玩具轮流玩经验</a><br>
+        <a href="#faq">班级玩具管理答疑</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 成了全班的公共玩具 · 班级共享玩具计划 · 本页内容用于展示共享玩具的实践方式。</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "成了全班的公共玩具",
+  "url": "https://example.com/gonggongwanju",
+  "description": "班级共享玩具计划的实践介绍，包含借阅规则、玩具目录、维护经验与常见问题。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "成了全班的公共玩具",
+    "url": "https://example.com/gonggongwanju"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/gonggongwanju?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* active nav on scroll */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function setActive(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(s, i){ if(s && s.offsetTop <= pos) idx = i; });
+    links.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }catch(e){ showToast('请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#toyGrid .card'));
+  var search = document.getElementById('toySearch');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(c){
+      var cat = c.getAttribute('data-cat');
+      var name = (c.getAttribute('data-name') + ' ' + c.textContent).toLowerCase();
+      var okCat = currentFilter === 'all' || cat === currentFilter;
+      var okQ = !q || name.indexOf(q) !== -1;
+      var show = okCat && okQ;
+      c.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* likes & save */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已标记为有用' : '已取消标记');
+    });
+  });
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ toggle */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('button');
+    btn.addEventListener('click', function(){
+      if(item.hasAttribute('open')){
+        item.removeAttribute('open');
+        btn.setAttribute('aria-expanded','false');
+      }else{
+        item.setAttribute('open','');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
